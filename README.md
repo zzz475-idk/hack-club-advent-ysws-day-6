@@ -7,7 +7,7 @@ porpouse: christmas tree decoration is it's porpuse.
 
 if you want to order one this is how expensive it is:
 
-  prize:
+  prize: around 40$(i couldn't check it bc a part is out of stock, and this guide didn't showed me how to search for the parts(what to type in)
     
 
 pictures:
